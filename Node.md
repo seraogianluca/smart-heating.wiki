@@ -1,0 +1,8 @@
+# Node
+Each node contains three resources: a temperature sensor, a humidity sensor, and a radiator. 
+
+# Sensor
+The sensor measures the humidity or the temperature based on the sensor type. To offer a realistic behaviour during the simulation, the sensors measure the quantity (temperature or humidity) by randomly extract it into an interval (min/max). The extraction is done periodically. It is possible to read the actual value in the sensor with a get request and change the interval with a post request. Data are exchanged in JSON format.
+
+# Radiators
+The radiator has three states: off, on, and max. Each status corresponds to a led, in particular: off (red), on (green) and max (yellow). It is possible to read the radiator status with a get request and change it with a post request. A temperature value in the post request lets set a threshold and starts the auto mode. The radiator will change its status based on the difference between the actual temperature and the threshold. For simulation purposes, the status change corresponds to a temperature and humidity interval change. In particular: off causes a decrease in temperature and an increase in humidity, on and max causes an increase in temperature and a decrease in humidity. The amount of variation is chosen randomly. It is sufficient to change the status to on, off, or max to stop the auto mode. Data are exchanged in JSON format. 
