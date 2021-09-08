@@ -1,5 +1,5 @@
 The cloud application interacts with the device network. At the start, the CoAP discovery begins to register the nodes. A thread executes the CoAP discovery; thus, it may happen that at the beginning, no device is registered. Meanwhile, the main menu is shown. From this menu is it possible to:
-* Look at the system status.
+* Look at the system status. Values from temperature and humidity sensors are the result of a moving window average.
 * Set the status of the radiators. This operation is available only if the system is in manual mode. The manual mode is the default mode at the startup.
 * Set the operation mode. The manual mode asks for the status of the radiators. The auto mode asks for the desired temperature. For simulation purposes, the temperature and humidity intervals are changed by the application with a post request in the manual mode and by the radiators in the auto mode.
 * Assign a room to sensors and actuators. It asks for the device address and the name of the room.
